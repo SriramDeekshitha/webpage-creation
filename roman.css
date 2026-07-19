@@ -1,0 +1,446 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+    
+    font-family: 'squarespace-ui-font';
+}
+nav{
+    /* border:2px solid; */
+    height:100px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+     justify-content: space-around;
+}
+/* nav div{
+    height:120px;
+    width:25%;
+} */
+img{
+    height:70px;
+    width:70px;
+    display:flex;
+    margin-left:30%;
+}
+/* nav ol>li{
+    display:flex;
+    align-items: center;
+
+} */
+nav ol{
+    list-style: none;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    font-size: 10px;
+    /* font-weight: 600; */
+    cursor:pointer;
+    font-family: 'squarespace-ui-font';
+    padding: 20px;
+     justify-content:space-between;
+     margin-left:20%;
+    
+}
+nav ol>li{
+    /* width:50%; */
+    margin-left: 10px;
+
+}
+nav div{
+    width:45%;
+}
+nav div+div{
+    width:140%;
+}
+#main1{
+    background-image: url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510764242245-JIWZSYBY8CYHZBOEUGAM/Ray+Romano+Loft+renovation+nyc+brooklyn+hamptons+luxury+construction.jpg?format=1500w");
+     background-repeat: no-repeat;
+    background-size: cover;
+    height:350px;
+    background-position:center center;
+    /* position: absolute; */
+    /* width:500%; */
+    display: flex;
+    /* flex-direction:column; */
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-attachment: scroll;
+    background-attachment: fixed;
+}
+#main1 h1{
+    /* border:2px solid; */
+    /* border:inherit; */
+    /* width:190%; */
+    display:flex;
+    margin-left:20%;
+    margin-top:-20%;
+    height:50px;
+    width:fit-content;
+    justify-content: space-around;
+    padding:20px;
+    text-align: center;
+    width:480px;
+    font-family: futura-pt;
+    background: #FFFFFF99;
+    padding:5px 2px;
+    align-items: center;
+
+}
+#main1 p{
+    /* border:2px solid; */
+    /* border:inherit; */
+    /* width:190%; */
+    display:flex;
+    margin-left:-80%;
+    margin-top:-2%;
+    height:50px;
+    width:fit-content;
+    justify-content: space-around;
+    padding:2px;
+    text-align: center;
+    width:480px;
+        font-family: proxima-nova;
+    /* font-family: futura-pt; */
+    background: #FFFFFFD9;
+    padding:15px 20px;
+    align-items: center;
+
+}
+#section1 h1{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-5%;
+    justify-content: center;
+    padding:90px;
+}
+#section1 p{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-19%;
+    justify-content: center;
+    padding:90px;
+    font-size:16px;
+    padding-right: 90px;
+}
+#main2{
+    background-image: url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510765722553-76QEADJUAJRSEYMGLNSA/Ray+Romano+Contracting+combination+renovation+luxury+contemporary+Upper+East+Side+NYC+Hamptons+Brooklyn+NJ.jpg?format=1500w");
+     background-repeat: no-repeat;
+    background-size: cover;
+    height:350px;
+    background-position:center center;
+    /* position: absolute; */
+    /* width:500%; */
+    display: flex;
+    /* flex-direction:column; */
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-attachment: scroll;
+    background-attachment: fixed;
+}
+#main2   p{
+    /* border:2px solid; */
+    /* border:inherit; */
+    /* width:190%; */
+    display:flex;
+    margin-left:-20%;
+    margin-top:-29%;
+    height:90px;
+    width:fit-content;
+    justify-content: space-around;
+    padding:2px;
+    text-align: center;
+    width:480px;
+        font-family: proxima-nova;
+    /* font-family: futura-pt; */
+    background: #FFFFFF99;
+    padding:15px 20px;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 200%;
+
+}
+#section2 h1{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-5%;
+    justify-content: center;
+    padding:90px;
+    font-size:20px;
+}
+#section2 p{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-19%;
+    justify-content: center;
+    padding:90px;
+    font-size:16px;
+    padding-right: 90px;
+    font-size:15px;
+}
+#main3{
+    background-image: url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510766494470-KZDDR11SFE43N4RHTCLR/Ray+Romano+Hamptons+Sag+Harbor+renovation.jpg?format=1500w");
+     background-repeat: no-repeat;
+    background-size: cover;
+    height:350px;
+    background-position:center center;
+    /* position: absolute; */
+    /* width:500%; */
+    display: flex;
+    /* flex-direction:column; */
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-attachment: scroll;
+    background-attachment: fixed;
+}
+#main3  p{
+    /* border:2px solid; */
+    /* border:inherit; */
+    /* width:190%; */
+    display:flex;
+    margin-left:-140%;
+    margin-top:-68%;
+    height:60px;
+    width:fit-content;
+    justify-content: space-around;
+    padding:2px;
+    text-align: center;
+    width:180px;
+        font-family: proxima-nova;
+    /* font-family: futura-pt; */
+    background: #FFFFFF99;
+    padding:15px 20px;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 200%;
+
+}
+#section3 h1{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-5%;
+    justify-content: center;
+    padding:90px;
+    font-size:20px;
+}
+#section3 p{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-19%;
+    justify-content: center;
+    padding:90px;
+    font-size:16px;
+    padding-right: 90px;
+    font-size:15px;
+}
+/* "Ray added value in ways that other G.C.s can't. Working with him is a pleasure. He more than doubled the value of my apartment through his gut renovations. I would recommend him to any person looking to make home improvements." */
+#main4{
+    background-image: url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1511367750555-BQMOKM1VBYO8IKWMX44W/1040.JPG?format=1500w");
+     background-repeat: no-repeat;
+    background-size: cover;
+    height:350px;
+    background-position:center center;
+    /* position: absolute; */
+    /* width:500%; */
+    display: flex;
+    /* flex-direction:column; */
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-attachment: scroll;
+    background-attachment: fixed;
+}
+#main4  p{
+    /* border:2px solid; */
+    /* border:inherit; */
+    /* width:190%; */
+    display:flex;
+    margin-left:-100%;
+    margin-top:-68%;
+    height:60px;
+    width:fit-content;
+    justify-content: space-around;
+    padding:2px;
+    text-align: center;
+    width:220px;
+        font-family: proxima-nova;
+    /* font-family: futura-pt; */
+    background: #FFFFFF99;
+    padding:15px 20px;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 200%;
+
+}
+#head{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-5%;
+    justify-content: center;
+    padding:90px;
+    font-size:20px;
+    /* margin-left:100%; */
+    /* line-height: 2.5%; */
+}
+/* #section4>h1+h1{
+    align-items: center;
+    text-align: center;
+    margin-top:99%;
+    justify-content: center;
+    padding:20px;
+    font-size:20px;
+} */
+ .d1{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-18%;
+    justify-content: center;
+    padding:90px;
+    font-size:20px;
+    /* line-height: 2.5%; */
+ }
+ .d2{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-19%;
+    justify-content: center;
+    padding:90px;
+    font-size:16px;
+    padding-right: 90px;
+    font-size:15px;
+
+ }
+#para{
+    align-items: center;
+    /* text-align: center; */
+    margin-top:-19%;
+    justify-content: center;
+    padding:90px;
+    font-size:16px;
+    padding-right: 90px;
+    font-size:15px;
+    /* margin-left:120%; */
+}
+#main5{
+    background-image: url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510767064224-MG3QKU4EG3Y4TCIEHUZQ/Custom+Closet+Ray+Rompano+Contracting+NYC+Brooklyn+Upper+east+Side+NYC+renovation.jpg?format=1500w");
+     background-repeat: no-repeat;
+    background-size: cover;
+    height:350px;
+    background-position:center center;
+    /* position: absolute; */
+    /* width:500%; */
+    display: flex;
+    /* flex-direction:column; */
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-attachment: scroll;
+    background-attachment: fixed;
+}
+#main5  p{
+    border:2px solid;
+    /* border:inherit; */
+    /* width:190%; */
+    display:flex;
+    margin-left:-50%;
+    margin-top:-68%;
+    height:60px;
+    width:fit-content;
+    justify-content: space-around;
+    padding:9px;
+    text-align: center;
+    width:220px;
+        font-family: proxima-nova;
+    /* font-family: futura-pt; */
+    background: #FFFFFF99;
+    padding:1px 2px;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 200%;
+}
+#s6{
+    display: flex;
+    flex-wrap: wrap;
+    gap:90px;
+    /* padding: px; */
+    margin-left: 20px;
+    margin-top:10%;
+    height:200%;
+    width:100%;
+ }
+ .img{
+    height:200px;
+    width:200px;
+ }
+ #s6 p{
+    margin-left: 120px;
+ }
+ /* .s1{
+    border:2px solid red;
+    height:200px;
+    width:200%;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+ } */
+ use{
+    fill:YELLOW;
+    height:120px;
+}
+ footer{
+    padding: 50px;
+    background-color: black;
+    /* height:150px; */
+    color:white;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 70px; */
+}
+aside{
+    width:20px;
+    height:20px;
+    background-color: white;
+    border-radius: 50%;
+    display:flex;
+    padding:3px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+
+
+}
+aside:hover{
+       background-color:rgba(255, 255, 255, 0.5);
+
+/* #top{
+    height:30px;
+    width:30px;
+    background-color: white;
+    border:2px solid gray;
+    border-radius: 50%;
+    /* align-items: center;
+    text-align: center; */
+    /* padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50%;
+     */
+} 
+#a1{
+    display: flex;
+    gap:20px;
+    /* justify-content: center;
+    align-items: center; */
+    margin-top: -1%;
+    /* fill:white; */
+}
+aside i{
+    color:black;
+    font-size:8px;
+}
